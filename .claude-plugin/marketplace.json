@@ -1,0 +1,183 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "flo-claude-plugins",
+  "description": "Florian's curated catalog of Claude Code plugins and skills.",
+  "owner": {
+    "name": "Flo500"
+  },
+  "plugins": [
+    {
+      "name": "impeccable",
+      "description": "Design fluency for frontend development. 23 commands (/impeccable polish, /impeccable audit, /impeccable critique, etc.) with curated anti-pattern detection to stop AI-generated UI from looking generic.",
+      "category": "design",
+      "author": {
+        "name": "Paul Bakaus"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pbakaus/impeccable.git"
+      },
+      "homepage": "https://impeccable.style"
+    },
+    {
+      "name": "taste-skill",
+      "description": "Frontend design taste skills - brutalist, minimalist, soft, redesign, stitch, and more - so AI-built interfaces stop looking like generic \"slop\".",
+      "category": "design",
+      "author": {
+        "name": "Leon Lin"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Leonxlnx/taste-skill.git"
+      },
+      "homepage": "https://www.tasteskill.dev"
+    },
+    {
+      "name": "superpowers",
+      "description": "Core skills library: TDD, debugging, collaboration patterns, and proven software development techniques.",
+      "category": "productivity",
+      "version": "6.3.0",
+      "author": {
+        "name": "Jesse Vincent"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/obra/superpowers.git"
+      },
+      "homepage": "https://github.com/obra/superpowers"
+    },
+    {
+      "name": "grill-me",
+      "description": "Matt Pocock's engineering skills bundle: grilling/planning interviews, spec and ticket flows, TDD, code review, domain modelling, and more (25 skills, including the Grill Me planning skill).",
+      "category": "productivity",
+      "author": {
+        "name": "Matt Pocock"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mattpocock/skills.git"
+      },
+      "homepage": "https://github.com/mattpocock/skills"
+    },
+    {
+      "name": "codex",
+      "description": "Official OpenAI plugin to run Codex from inside Claude Code: code reviews, adversarial security audits, bug investigations, and full task delegation via /codex: commands.",
+      "category": "development",
+      "author": {
+        "name": "OpenAI"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/openai/codex-plugin-cc.git"
+      },
+      "homepage": "https://github.com/openai/codex-plugin-cc"
+    },
+    {
+      "name": "security-guidance",
+      "description": "Security review for Claude-generated code: pattern-based warnings on edits, LLM-powered diff review on stop, and an agentic commit reviewer catching injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes.",
+      "category": "security",
+      "version": "2.0.7",
+      "author": {
+        "name": "David Dworken",
+        "email": "dworken@anthropic.com"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/security-guidance"
+      },
+      "homepage": "https://code.claude.com/docs/en/security-guidance"
+    },
+    {
+      "name": "example-skills",
+      "description": "Anthropic's official example Agent Skills bundle, including Skill Creator - an interactive skill-building tool that guides you through creating new skills via Q&A.",
+      "category": "productivity",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/anthropics/skills.git"
+      },
+      "homepage": "https://github.com/anthropics/skills"
+    },
+    {
+      "name": "firecrawl",
+      "description": "Web scraping and crawling powered by Firecrawl. Turn any website into clean, LLM-ready markdown or structured data. Scrape single pages, crawl entire sites, search the web, and extract structured information.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/firecrawl/firecrawl-claude-plugin.git",
+        "sha": "109f8bd4bdc37825106d5943a59dd72ece3cf094"
+      },
+      "homepage": "https://firecrawl.dev"
+    },
+    {
+      "name": "playwright",
+      "description": "Browser automation and end-to-end testing MCP server by Microsoft. Lets Claude interact with web pages, take screenshots, fill forms, click elements, and run automated browser testing workflows.",
+      "category": "development",
+      "author": {
+        "name": "Microsoft"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "external_plugins/playwright"
+      },
+      "homepage": "https://playwright.dev"
+    },
+    {
+      "name": "hyperframes",
+      "description": "HyperFrames by HeyGen: write HTML, render video. Compositions, GSAP/runtime-adapter animations, captions, voiceovers, audio-reactive visuals, and website-to-video capture.",
+      "category": "design",
+      "author": {
+        "name": "HeyGen"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heygen-com/hyperframes.git",
+        "sha": "42b94fd5dbab4a278a9094a26836b8ceaf96b27f"
+      },
+      "homepage": "https://hyperframes.heygen.com"
+    },
+    {
+      "name": "claude-mem",
+      "description": "Persistent memory system for Claude Code. Captures what your agent does during a session, compresses it, and injects relevant context back into future sessions.",
+      "category": "productivity",
+      "version": "13.15.3",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/thedotmack/claude-mem.git",
+        "path": "plugin"
+      },
+      "homepage": "https://docs.claude-mem.ai"
+    },
+    {
+      "name": "ponytail",
+      "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
+      "category": "productivity",
+      "version": "4.9.0",
+      "author": {
+        "name": "Dietrich Gebert"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DietrichGebert/ponytail.git"
+      },
+      "homepage": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "name": "caveman",
+      "description": "Ultra-compressed communication mode. Cuts a large share of output tokens against an unprompted baseline while keeping full technical accuracy by speaking like a caveman.",
+      "category": "productivity",
+      "author": {
+        "name": "Julius Brussee"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/JuliusBrussee/caveman.git"
+      },
+      "homepage": "https://github.com/JuliusBrussee/caveman"
+    }
+  ]
+}
