@@ -1,0 +1,8 @@
+{
+  "name": "road-trip-planner",
+  "description": "Plan multi-day road trips and travel routes: verified driving times, Google Maps nav links, Leaflet HTML guides, weather-based packing checklist, budget summary.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Flo500"
+  }
+}

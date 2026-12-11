@@ -1,0 +1,7 @@
+{
+  "name": "skill-advisor",
+  "version": "1.0.0",
+  "description": "Schlägt zu Beginn jeder Sitzung die passendsten Skills für die Aufgabe vor und nutzt einen Skill erst nach Zustimmung.",
+  "author": { "name": "Flo500" },
+  "license": "MIT"
+}

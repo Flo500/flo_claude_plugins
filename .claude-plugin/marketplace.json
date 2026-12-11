@@ -141,18 +141,6 @@
       "homepage": "https://hyperframes.heygen.com"
     },
     {
-      "name": "claude-mem",
-      "description": "Persistent memory system for Claude Code. Captures what your agent does during a session, compresses it, and injects relevant context back into future sessions.",
-      "category": "productivity",
-      "version": "13.15.3",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/thedotmack/claude-mem.git",
-        "path": "plugin"
-      },
-      "homepage": "https://docs.claude-mem.ai"
-    },
-    {
       "name": "ponytail",
       "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
       "category": "productivity",
@@ -178,6 +166,202 @@
         "url": "https://github.com/JuliusBrussee/caveman.git"
       },
       "homepage": "https://github.com/JuliusBrussee/caveman"
+    },
+    {
+      "name": "skill-advisor",
+      "description": "Fragt zu Beginn jeder Sitzung, welcher Skill zur Aufgabe passt, und nutzt ihn erst nach Zustimmung.",
+      "category": "productivity",
+      "author": {
+        "name": "Flo500"
+      },
+      "source": "./plugins/skill-advisor"
+    },
+    {
+      "name": "road-trip-planner",
+      "description": "Multi-day road trips: verified driving times, Google Maps nav links, Leaflet HTML guides, packing checklist, budget summary.",
+      "category": "travel",
+      "author": {
+        "name": "Flo500"
+      },
+      "source": "./plugins/road-trip-planner"
+    },
+    {
+      "name": "sales",
+      "description": "Anthropic: prep calls, summarize and follow up, research accounts, review deals and pipeline, write the forecast.",
+      "category": "business",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "sales"
+      }
+    },
+    {
+      "name": "marketing",
+      "description": "Anthropic: create content, plan campaigns, analyze performance, keep brand voice consistent.",
+      "category": "business",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "marketing"
+      }
+    },
+    {
+      "name": "design",
+      "description": "Anthropic: design critique, design systems, UX writing, accessibility audits, research synthesis, dev handoff.",
+      "category": "design",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "design"
+      }
+    },
+    {
+      "name": "small-business",
+      "description": "Anthropic: ready-made small business workflows (bookkeeping, payroll, leads, content) with approval on every money/customer step.",
+      "category": "business",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "small-business"
+      }
+    },
+    {
+      "name": "cowork-plugin-management",
+      "description": "Anthropic: create and customize plugins for your own tools and workflows.",
+      "category": "productivity",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "cowork-plugin-management"
+      }
+    },
+    {
+      "name": "pdf-viewer",
+      "description": "Anthropic: view, annotate, fill and sign PDFs in a live interactive viewer.",
+      "category": "productivity",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "pdf-viewer"
+      }
+    },
+    {
+      "name": "brand-voice",
+      "description": "Tribe AI: turn scattered brand materials into brand guidelines and apply them to every piece of content.",
+      "category": "business",
+      "author": {
+        "name": "Tribe AI"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "partner-built/brand-voice"
+      }
+    },
+    {
+      "name": "figma",
+      "description": "Figma MCP server plus skills for design-to-code, code-to-design, libraries, FigJam and Slides.",
+      "category": "design",
+      "author": {
+        "name": "Figma"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/figma/mcp-server-guide.git"
+      }
+    },
+    {
+      "name": "canva",
+      "description": "Create, edit, review, resize and brand-check Canva designs with the Canva MCP server.",
+      "category": "design",
+      "author": {
+        "name": "Canva"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/canva-sdks/canva-skills.git",
+        "path": "plugins/canva"
+      }
+    },
+    {
+      "name": "frontend-design",
+      "description": "Anthropic: distinctive, production-grade frontend design skill.",
+      "category": "design",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/frontend-design"
+      }
+    },
+    {
+      "name": "telegram",
+      "description": "Telegram channel for Claude Code: messaging bridge with access control.",
+      "category": "productivity",
+      "author": {
+        "name": "Anthropic"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "external_plugins/telegram"
+      }
+    },
+    {
+      "name": "unity",
+      "description": "Unity's official plugin: game development, monetization and performance skills.",
+      "category": "gamedev",
+      "author": {
+        "name": "Unity Technologies"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Unity-Technologies/unity-agent-plugin.git"
+      }
+    },
+    {
+      "name": "unreal-engine-skills-for-claude-code",
+      "description": "Control the Unreal Editor from Claude Code via MCP: actors, blueprints, materials, Niagara, Sequencer and more.",
+      "category": "gamedev",
+      "author": {
+        "name": "Epic Games"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin.git"
+      }
+    },
+    {
+      "name": "meshy-3d-agent",
+      "description": "Generate 3D models, textures and images, rig and animate characters, prepare models for 3D printing (Meshy AI).",
+      "category": "3d",
+      "author": {
+        "name": "Meshy"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/meshy-dev/meshy-3d-agent.git"
+      }
     }
   ]
 }
